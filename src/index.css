@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Suwaseriya Medical Dashboard Colors */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    /* Glass surfaces */
+    --card: 0 0% 100% / 60%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100% / 60%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Primary - Suwaseriya Blue */
+    --primary: 210 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 210 100% 60%;
+    --primary-dark: 210 100% 40%;
+
+    /* Secondary - Medical Green */
+    --secondary: 151 55% 41.5%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 151 55% 51.5%;
+
+    /* Emergency Red */
+    --emergency: 0 84% 60%;
+    --emergency-foreground: 0 0% 100%;
+    --emergency-light: 0 84% 70%;
+
+    /* Warning Orange */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Success Green */
+    --success: 151 55% 41.5%;
+    --success-foreground: 0 0% 100%;
+
+    /* Muted backgrounds */
+    --muted: 210 40% 98% / 60%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 100% / 40%;
+    --input: 214.3 31.8% 91.4% / 40%;
+    --ring: 210 100% 50%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 100% / 50%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 0 0% 100% / 35%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    /* iOS-like soft gradients and shadows */
+    --gradient-primary: linear-gradient(140deg, hsl(206 100% 95%) 0%, hsl(255 100% 97%) 50%, hsl(196 100% 94%) 100%);
+    --gradient-secondary: radial-gradient(1200px 800px at 10% -10%, hsl(210 100% 92% / 50%), transparent 60%),
+      radial-gradient(1000px 600px at 100% 0%, hsl(280 100% 95% / 45%), transparent 55%),
+      radial-gradient(800px 800px at 50% 120%, hsl(190 100% 90% / 40%), transparent 60%);
+    --gradient-emergency: linear-gradient(140deg, hsl(0 100% 65% / 90%), hsl(10 90% 60% / 90%));
+    --gradient-hero: radial-gradient(600px 400px at 20% 10%, hsl(210 100% 92% / 60%), transparent 60%),
+      radial-gradient(800px 500px at 80% 0%, hsl(270 100% 95% / 60%), transparent 55%),
+      linear-gradient(180deg, hsl(0 0% 100%), hsl(210 100% 97%));
+
+    --shadow-card: 0 10px 30px hsl(215 27% 16% / 12%), 0 1px 0 0 hsl(0 0% 100% / 40%) inset,
+      0 0 0 1px hsl(0 0% 100% / 20%) inset;
+    --shadow-medical: 0 12px 40px hsl(210 100% 50% / 20%);
+    --shadow-emergency: 0 12px 40px hsl(0 84% 60% / 25%);
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9% / 40%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9% / 40%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5% / 60%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 100% / 15%;
+    --input: 217.2 32.6% 17.5% / 40%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10% / 55%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 0 0% 100% / 12%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    --gradient-primary: linear-gradient(140deg, hsl(222 84% 8%), hsl(220 60% 12%));
+    --gradient-secondary: radial-gradient(1200px 800px at 10% -10%, hsl(210 100% 62% / 15%), transparent 60%),
+      radial-gradient(1000px 600px at 100% 0%, hsl(280 100% 70% / 15%), transparent 55%),
+      radial-gradient(800px 800px at 50% 120%, hsl(190 100% 60% / 10%), transparent 60%);
+    --gradient-hero: radial-gradient(600px 400px at 20% 10%, hsl(220 60% 20% / 60%), transparent 60%),
+      radial-gradient(800px 500px at 80% 0%, hsl(260 60% 22% / 60%), transparent 55%),
+      linear-gradient(180deg, hsl(222 84% 8%), hsl(220 60% 12%));
+
+    --shadow-card: 0 10px 30px hsl(220 40% 2% / 60%), 0 1px 0 0 hsl(0 0% 100% / 6%) inset,
+      0 0 0 1px hsl(0 0% 100% / 8%) inset;
+    --shadow-medical: 0 12px 40px hsl(210 100% 70% / 20%);
+    --shadow-emergency: 0 12px 40px hsl(0 84% 60% / 25%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply text-foreground;
+    background-image: var(--gradient-hero), var(--gradient-secondary);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: hsl(var(--background));
+  }
+}
